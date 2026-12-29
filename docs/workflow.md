@@ -10,6 +10,6 @@ flowchart TD
     E -->|No| G[Save Failure Evidence]
     F --> H[Release Branch]
     H --> I[Review and Approval]
-    I --> J[Protected Main Branch]
+    I --> J[Main Branch (Local Pre-push Guard)]
     J --> K[Final Output]
 ```
