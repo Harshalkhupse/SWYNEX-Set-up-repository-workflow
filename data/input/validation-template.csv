@@ -1,4 +1,4 @@
 test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal input,,,,
-T02,Missing or empty input,,,,
-T03,Constraint violation,,,,
+T01,Normal input,Accept 24 records,PASS: 24 records validated,PASS,evidence/T01-normal.txt
+T02,Missing or empty input,Reject empty input,FAIL: Missing or incorrect fields,PASS,evidence/T02-empty.txt
+T03,Constraint violation,Reject negative duration,FAIL: Duration cannot be negative,PASS,evidence/T03-negative.txt
